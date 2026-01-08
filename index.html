@@ -1,0 +1,217 @@
+  <html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trang chủ </title>
+  <style>
+    body {margin:0; font-family: 'Segoe UI', sans-serif; background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364); color:#fff;}
+    header {background:linear-gradient(90deg, #0f0c29, #302b63, #24243e); padding:20px; text-align:center; box-shadow:0 0 20px #0ff;}
+    header h1 {margin:0; font-size:2em; text-shadow:0 0 10px #0ff;}
+    nav {display:flex; justify-content:center; background:#111; padding:10px; box-shadow:0 0 10px #0ff;}
+    nav a {margin:0 15px; text-decoration:none; color:#0ff; font-weight:bold; padding:8px 15px; border-radius:8px; transition:0.3s;}
+    nav a:hover {background:#0ff; color:#000; box-shadow:0 0 15px #0ff;}
+    .tab-content {ma>x-width:900px; margin:auto; padding:20px;}
+    .tab-pane {display:none; background:rgba(0,0,0,0.6); padding:20px; border-radius:12px; box-shadow:0 0 20px rgba(0,255,255,0.3); animation: fadeIn 0.5s ease;}
+    .tab-pane.active {display:block;}
+    .btn-download {display:inline-flex; align-items:center; gap:10px; background:#0f0; color:#000; padding:12px 20px; border-radius:50px; text-decoration:none; font-weight:bold; box-shadow:0 0 15px #0f0; transition:0.3s;}
+    .btn-download:hover {transform:scale(1.05); box-shadow:0 0 25px #0f0;}
+    .game-card {display:flex; align-items:center; gap:15px; background:rgba(0,0,0,0.8); padding:15px; border-radius:12px; box-shadow:0 0 10px #0ff; margin-bottom:15px;}
+    .game-card img {width:80px; height:80px; border-radius:16px; object-fit:cover; box-shadow:0 0 10px #0ff;}
+    .updates .update {padding:10px 0; border-bottom:1px solid rgba(255,255,255,0.2);}
+    .updates .update:last-child {border-bottom:none;}
+    iframe {width:100%; height:400px; border:none; border-radius:8px; box-shadow:0 0 10px #0ff;}
+    footer {text-align:center; padding:20px; margin-top:30px; font-size:0.9em; color:#aaa;}
+    @keyframes fadeIn {from {opacity:0; transform:translateY(10px);} to {opacity:1; transform:translateY(0);}}
+
+.script-box {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid #0ff;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px #0ff;
+}
+.script-box textarea {
+  width: 100%;
+  height: 70px;
+  background: #111;
+  color: #0ff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px;
+  resize: none;
+  font-family: monospace;
+}
+.script-box button {
+  margin-top: 8px;
+  background: #0ff;
+  color: #000;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.script-box button:hover {
+  background: #00cccc;
+  box-shadow: 0 0 15px #0ff;
+}
+
+  </style>
+  <script>
+    function openTab(tabId) {
+      document.querySelectorAll('.tab-pane').forEach(el => el.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+    }
+    window.onload = () => {openTab('download');};
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Server Cloud Ara</h1>
+    <p>Click vào sever bạn muốn mở nếu sever đó lỗi bạn hãy quay lại và chọn sever khác</p>
+  </header>
+
+
+
+<style>
+.menu {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+.menu-toggle {
+  background:#0ff;
+  color:#000;
+  border:none;
+  width:50px;
+  height:50px;
+  font-size:1.5em;
+  font-weight:bold;
+  border-radius:50%;
+  cursor:pointer;
+  box-shadow:0 0 10px #0ff;
+}
+.menu-links {
+  display:none;
+  flex-direction:column;
+  gap:10px;
+  position: absolute;
+  bottom: 60px;
+  right: 0;
+  background:rgba(0,0,0,0.8);
+  padding:10px;
+  border-radius:10px;
+  box-shadow:0 0 10px #0ff;
+}
+.menu-links a {
+  text-decoration:none;
+  color:#0ff;
+  font-weight:bold;
+  background:rgba(0,0,0,0.5);
+  padding:8px 15px;
+  border-radius:8px;
+  transition:0.3s;
+}
+.menu-links a:hover {
+  background:#0ff;
+  color:#000;
+}
+
+.script-box {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid #0ff;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px #0ff;
+}
+.script-box textarea {
+  width: 100%;
+  height: 70px;
+  background: #111;
+  color: #0ff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px;
+  resize: none;
+  font-family: monospace;
+}
+.script-box button {
+  margin-top: 8px;
+  background: #0ff;
+  color: #000;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.script-box button:hover {
+  background: #00cccc;
+  box-shadow: 0 0 15px #0ff;
+}
+
+.icon-script {
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+  </style>
+
+<script>
+function toggleMenu(){
+  const menu = document.getElementById('menuLinks');
+  menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+}
+</script>
+
+        <div class="game-card">
+        <img src="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_5_15_638514072810519892_now-gg.jpg" alt="Sever 1">
+        <div>
+          <h3>Sever 1</h3>
+          <p>Online ✔️</p>
+          <a class="btn-download" href="https://now.gg/apps/upd-fish-it/19907/upd-fish-it.html" target="_blank">Khởi Động</a>
+        </div>
+      </div>
+        <div class="game-card">
+        <img src="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_5_15_638514072810519892_now-gg.jpg" alt="Sever 2">
+        <div>
+          <h3>Sever 2</h3>
+          <p>Online ✔️</p>
+          <a class="btn-download" href="https://now.gg/apps/Grow-a-Garden/19903/Grow-a-Garden.html" target="_blank">Khởi Động</a>
+        </div>
+      </div>
+        <div class="game-card">
+        <img src="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_5_15_638514072810519892_now-gg.jpg" alt="Sever 3">
+        <div>
+          <h3>Sever 3</h3>
+          <p>Online ✔️</p>
+          <a class="btn-download" href="https://mathsspot.com/apps/a/19900/b.html" target="_blank">Khởi Động</a>
+        </div>
+      </div>
+        <div class="game-card">
+        <img src="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_5_15_638514072810519892_now-gg.jpg" alt="Sever 4">
+        <div>
+          <h3>Sever 4</h3>
+          <p>Online ✔️</p>
+          <a class="btn-download" href="https://now.gg/apps/update-65-anime-rang/19910/update-65-anime-rang.html" target="_blank">Khởi Động</a>
+        </div>
+      </div>
+        <div class="game-card">
+        <img src="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2024_5_15_638514072810519892_now-gg.jpg" alt="Sever 5">
+        <div>
+          <h3>Sever 5</h3>
+          <p>Online ✔️</p>
+          <a class="btn-download" href="https://now.gg/apps/99-nights/19902/99-nights.html" target="_blank">Khởi Động</a>
+    </div>
+  </div>
+
+<h3>Website created by DanhMod<h3>
+<h4>@danhnekk123@gmail.com<h4>
+Thanks you!!
